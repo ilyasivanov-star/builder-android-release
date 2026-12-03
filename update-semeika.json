@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.3.0",
-  "apkUrl": "https://github.com/ilyasivanov-star/builder-android-release/releases/download/semeika-0.3.0/RoboSemeika-0.3.0-debug.apk",
-  "notes": "Переименование пакета com.buildervideo.kurier → com.buildervideo.semeika; фикс легаси-манифеста Видосика (update.json → update-vidosik.json); аватар Нотки"
+  "versionCode": 13,
+  "versionName": "0.4.0",
+  "apkUrl": "https://github.com/ilyasivanov-star/builder-android-release/releases/download/semeika-0.4.0/RoboSemeika-0.4.0-debug.apk",
+  "notes": "Робо-семейка 0.4.0 — состав семейки: без Android-Вокальчика (его заменила Нотка: анализ нот из файла и сохранение проекта теперь в ней). Пять роботов: Семейка, Видосик, Файлик, Музончик, Нотка."
 }
