@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.16.2",
-  "apkUrl": "https://github.com/ilyasivanov-star/builder-android-release/releases/download/notka-1.16.2/RobotNotka-Android-1.16.2.apk",
-  "notes": "Ноты песни — в такт вокалу: раньше звук ждал в буфере около 0,17 с, теперь движок ставит каждую ноту на её время. Клавиши и плитки отзываются быстрее — буфер звука сокращён до 46 мс. Старт, пауза, ⏮ и повтор: вокал пускается на 0,6 с раньше места, чтобы первая нота не опоздала, пока плеер разгоняется. В панели ⚙ — подстройка «Ноты: −20 мс … +20 мс» на случай особого телефона (запоминается)."
+  "versionCode": 22,
+  "versionName": "1.17.0",
+  "apkUrl": "https://github.com/ilyasivanov-star/builder-android-release/releases/download/notka-1.17.0/RobotNotka-Android-1.17.0.apk",
+  "notes": "Новая иконка приложения: робот-девочка с бантиком и нотой (вместо клавиш пианино)"
 }
